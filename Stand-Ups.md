@@ -9,3 +9,11 @@
  > Plan to begin writing code in Java for Javalin, Controller, Service and DAO
 - Roadblocks: 
  > None as of now
+
+## Friday June 24
+- Yesterday: 
+ > Designed test restful endpoints for POST upon login. Created login page html and JS with session memory after login + error message on invalid information.
+- Today: 
+ > Create my home page. Develop the Create Account Form and assign the JS script for accessing the restful endpoint to create a user account.
+- Roadblocks: 
+ > lack of experience in HTML writing is slowing me down.
