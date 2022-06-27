@@ -1,13 +1,13 @@
 # Week 1
 
 ## Thursday June 23
-- Yesterday:
+* Yesterday:
  - Pen & Paper wrote down the plan/to-do list for project 1
- -- Created data tables in 3NF
+ - Created data tables in 3NF
  - Set up Connection Util
-- Today: 
+* Today: 
  - Plan to begin writing code in Java for Javalin, Controller, Service and DAO
-- Roadblocks: 
+* Roadblocks: 
  - None as of now
 
 ## Friday June 24
