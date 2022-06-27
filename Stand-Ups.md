@@ -17,3 +17,18 @@
  > Create my home page. Develop the Create Account Form and assign the JS script for accessing the restful endpoint to create a user account.
 - Roadblocks: 
  > lack of experience in HTML writing is slowing me down.
+
+# Week 2
+
+## Monday, June 27th
+- Yesterday:
+ > Set Up HTML/JS for the create account page, home page, create new request page, view single request page
+ > Wrote RESTful endpoints for all of the above mentioned pages.
+
+ > Set Up HTML/JS for the View All Request page and View Single Request Page links between View All Request <> Single Request
+ > Wrote RESTful endpoints for the above mentioned pages.
+
+- Today:
+ > Write the HTML/JS/RESTful End
+- Roadblocks:
+ > Currently no roadblocks.
