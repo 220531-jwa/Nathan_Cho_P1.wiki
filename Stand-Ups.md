@@ -32,3 +32,14 @@
  > Write the HTML/JS/RESTful End
 - Roadblocks:
  > Currently no roadblocks.
+
+## Tuesday June 28th
+- Yesterday:
+ > Set up a written plan for Finance Manager part of project
+ > Set up html and javascript for finance manager pages.
+
+- Today:
+ > Finish Finance Manager Page
+
+- Roadblocks:
+ > None at the moment.
