@@ -43,3 +43,14 @@
 
 - Roadblocks:
  > None at the moment.
+
+## Wednesday June 29th
+ - Yesterday:
+ > Wrote my front/back end for the manager side
+ 
+ - Today:
+ > Finalize MVP (last thing left is editing requests from employee side)
+ > Write some Tests and CSS styling
+
+ - Roadblocks:
+ > None.
