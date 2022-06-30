@@ -54,3 +54,13 @@
 
  - Roadblocks:
  > None.
+
+##Thursday June 30th
+ - Yesterday:
+ > Finished employee editing request tickets. - Finished MVP
+
+ - Today:
+ > Start CSS styling and writing tests
+
+ - Roadblocks:
+ > none.
