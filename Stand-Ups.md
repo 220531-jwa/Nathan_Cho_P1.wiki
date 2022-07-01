@@ -64,3 +64,14 @@
 
  - Roadblocks:
  > none.
+
+## Friday July 1st
+ - Yesterday:
+ > Finished the CSS styling on my project.
+ > Wrote JUnit tests for the Service and Controller class >94% coverage
+
+ - Today:
+ > Either take a break and write the portfolio or write up the Selenium Tests
+
+ - Roadblocks:
+ > none.
